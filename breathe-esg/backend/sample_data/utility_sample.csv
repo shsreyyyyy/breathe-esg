@@ -1,0 +1,15 @@
+billing_period_start,billing_period_end,meter_id,site_name,consumption_kwh,unit,tariff,amount_inr
+2024-01-01,2024-01-31,METER-BLR-001,Bangalore Office - Block A,45200,kWh,Industrial HT,361600
+2024-01-01,2024-01-31,METER-BLR-002,Bangalore Office - Block B,28400,kWh,Industrial HT,227200
+2024-01-01,2024-01-31,METER-MUM-001,Mumbai HQ,82000,kWh,Commercial HT,819000 
+2024-02-01,2024-02-29,METER-BLR-001,Bangalore Office - Block A,43100,kWh,Industrial HT,344800
+2024-02-01,2024-02-29,METER-BLR-002,Bangalore Office - Block B,27200,kWh,Industrial HT,217600
+2024-02-01,2024-02-29,METER-MUM-001,Mumbai HQ,79500,kWh,Commercial HT,795000
+2024-03-01,2024-03-31,METER-BLR-001,Bangalore Office - Block A,47800,kWh,Industrial HT,382400
+2024-03-01,2024-03-31,METER-BLR-002,Bangalore Office - Block B,31200,kWh,Industrial HT,249600
+2024-03-01,2024-03-31,METER-MUM-001,Mumbai HQ,88000,kWh,Commercial HT,880000
+2024-03-01,2024-03-31,METER-DEL-001,Delhi Branch,156000,kWh,Industrial HT,1248000
+2024-04-01,2024-04-30,METER-BLR-001,Bangalore Office - Block A,44500,kWh,Industrial HT,356000
+2024-04-01,2024-04-30,METER-BLR-002,Bangalore Office - Block B,29100,kWh,Industrial HT,232800
+2024-04-01,2024-04-30,METER-MUM-001,Mumbai HQ,81000,kWh,Commercial HT,810000
+2024-04-01,2024-04-30,METER-DEL-001,Delhi Branch,38500,kWh,Industrial HT,308000

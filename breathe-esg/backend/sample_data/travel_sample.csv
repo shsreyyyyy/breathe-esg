@@ -1,0 +1,21 @@
+travel_date,employee_id,trip_type,origin,destination,distance_km,nights,amount_usd,purpose
+2024-01-08,EMP001,FLIGHT,BOM,DEL,,0,12500,Client meeting Delhi
+2024-01-08,EMP001,HOTEL,,DEL,,2,180,Client meeting Delhi
+2024-01-09,EMP001,CAR,DEL,DEL,45,0,35,Airport transfer
+2024-01-15,EMP002,FLIGHT,BLR,BOM,,0,8200,Sales conference Mumbai
+2024-01-15,EMP003,FLIGHT,DEL,BLR,,0,9800,Engineering offsite
+2024-01-16,EMP003,HOTEL,,BLR,,3,150,Engineering offsite
+2024-02-05,EMP004,FLIGHT,BOM,LHR,,0,85000,UK client visit
+2024-02-05,EMP004,HOTEL,,LHR,,4,320,UK client visit
+2024-02-06,EMP004,CAR,LHR,LHR,80,0,120,London office travel
+2024-02-12,EMP001,FLIGHT,DEL,BOM,,0,11000,Quarterly review
+2024-02-20,EMP005,FLIGHT,BOM,HYD,,0,6500,Training program
+2024-02-20,EMP005,HOTEL,,HYD,,1,90,Training program
+2024-03-01,EMP002,FLIGHT,BLR,DEL,,0,9200,Leadership summit
+2024-03-01,EMP006,FLIGHT,DEL,JFK,,0,120000,USA partner meeting
+2024-03-01,EMP006,HOTEL,,JFK,,5,450,USA partner meeting
+2024-03-02,EMP006,CAR,JFK,JFK,60,0,95,NYC office commute
+2024-03-10,EMP003,FLIGHT,BLR,BOM,,0,8800,Project kickoff
+2024-04-05,EMP007,FLIGHT,BOM,DEL,,0,13200,Strategy session
+2024-04-05,EMP007,HOTEL,,DEL,,1,110,Strategy session
+2024-04-12,EMP001,FLIGHT,DEL,CCU,,0,9500,East region review

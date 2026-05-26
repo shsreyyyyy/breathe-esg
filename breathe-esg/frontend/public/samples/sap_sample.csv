@@ -1,0 +1,17 @@
+BUDAT;MATNR;WERKS;MENGE;MEINS;BKTXT
+2024-01-05;MAT-DIESEL-001;PLANT01;5000;L;Diesel fuel for generator - Building A
+2024-01-12;MAT-DIESEL-001;PLANT02;3200;L;Diesel fuel for transport fleet
+2024-01-18;MAT-PETROL-002;PLANT01;1500;L;Petrol for company vehicles
+2024-01-25;MAT-DIESEL-001;PLANT03;8000;L;Diesel fuel for backup generator
+2024-02-03;MAT-DIESEL-001;PLANT01;4800;L;Diesel fuel for generator - Building A
+2024-02-10;MAT-GOODS-010;PLANT01;2500;KG;Office supplies and stationery
+2024-02-15;MAT-DIESEL-001;PLANT02;3500;L;Diesel fuel for transport fleet
+2024-02-20;MAT-GOODS-020;PLANT01;800;KG;IT equipment components
+2024-03-01;MAT-DIESEL-001;PLANT01;5200;L;Diesel fuel for generator - Building A
+2024-03-08;MAT-PETROL-002;PLANT02;1800;L;Petrol for company vehicles
+2024-03-15;MAT-DIESEL-001;PLANT03;25000;L;Diesel fuel for backup generator
+2024-03-22;MAT-GOODS-010;PLANT01;3200;KG;Packaging materials procurement
+2024-04-01;MAT-DIESEL-001;PLANT01;4900;L;Diesel fuel for generator - Building A
+2024-04-10;MAT-DIESEL-001;PLANT02;3100;L;Diesel fuel for transport fleet
+2024-04-18;MAT-GOODS-030;PLANT02;1200;KG;Cleaning and maintenance supplies
+2024-04-25;MAT-DIESEL-001;PLANT01;5100;L;Diesel fuel for generator - Building B
